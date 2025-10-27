@@ -1,0 +1,43 @@
+.vs/
+ 
+# Build Folders
+
+bin/
+
+obj/
+ 
+# User-specific files
+
+*.user
+
+*.suo
+
+*.userprefs
+ 
+# Visual Studio temporary files
+
+*.vsp
+
+*.vspscc
+
+*.vssscc
+ 
+# NUnit test result files
+
+TestResult.xml
+
+*.trx
+ 
+# NuGet packages
+
+*.nupkg
+
+packages/
+ 
+# Others
+
+*.log
+
+*.tmp
+
+ 
